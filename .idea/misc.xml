@@ -6,6 +6,8 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/clientquarkus/pom.xml" />
+        <option value="$PROJECT_DIR$/opencv/pom.xml" />
       </list>
     </option>
   </component>

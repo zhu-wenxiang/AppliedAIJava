@@ -16,6 +16,7 @@ public class JLama {
     public static void main(String[] args) {
         try {
             whatIsJDKPrompt();
+            
         } catch (Exception e) {
             e.printStackTrace();
         }
