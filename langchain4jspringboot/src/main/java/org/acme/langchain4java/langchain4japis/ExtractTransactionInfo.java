@@ -1,4 +1,4 @@
-package org.acme.langchain4java.transactions;
+package org.acme.langchain4java.langchain4japis;
 
 
 import dev.langchain4j.model.chat.ChatModel;
@@ -27,7 +27,7 @@ public class ExtractTransactionInfo {
     public static void main(String[] args) {
 
         ChatModel model = OpenAiChatModel.builder()
-                .baseUrl( "http://localhost:11434/v1")
+                .baseUrl( "http://127.0.0.1:11434/v1")
                 .apiKey("ollama")
                 .modelName("hermes3:3b")
                 .build();
