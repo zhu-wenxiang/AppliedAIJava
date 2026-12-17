@@ -19,7 +19,6 @@ public class ScreenShotResource {
     @Inject
     ChatModel chatLanguageModel;
 
-
     @GET
     @Path("/ai")
     @Produces(MediaType.TEXT_PLAIN)
@@ -32,23 +31,24 @@ public class ScreenShotResource {
     @Produces(MediaType.TEXT_PLAIN)
     public String extract() {
 
-//        UserMessage userMessage = UserMessage.from(
-//                TextContent.from(
-//                        "This image was reported on a GitHub issue." +
-//                                "If this is a snippet of Java code, please respond " +
-//                                "with only the Java code. " +
-//                                "If the lines are numbered, remove them from the output." +
-//                                "If it is not Java code, respond with 'NOT AN IMAGE'"),
-//                ImageContent.from(
-//                        URI.create("https://i.postimg.cc/fL6x1MK9/screenshot.png")
-//                )
-//        );
-        UserMessage userMessage = UserMessage.from(TextContent.from( "This image was reported on a GitHub issue." +
-                                "If this is a snippet of Java code, please respond " +
-                                "with only the Java code. " +
-                                "If the lines are numbered, remove them from the output." +
-                                "If it is not Java code, respond with 'NOT AN IMAGE'"),
-                ImageContent.from(ImageTool.convertUrl(URI.create("https://i.postimg.cc/fL6x1MK9/screenshot.png")),"image/png"));
+        // UserMessage userMessage = UserMessage.from(
+        // TextContent.from(
+        // "This image was reported on a GitHub issue." +
+        // "If this is a snippet of Java code, please respond " +
+        // "with only the Java code. " +
+        // "If the lines are numbered, remove them from the output." +
+        // "If it is not Java code, respond with 'NOT AN IMAGE'"),
+        // ImageContent.from(
+        // URI.create("https://i.postimg.cc/fL6x1MK9/screenshot.png")
+        // )
+        // );
+        UserMessage userMessage = UserMessage.from(TextContent.from("This image was reported on a GitHub issue." +
+                "If this is a snippet of Java code, please respond " +
+                "with only the Java code. " +
+                "If the lines are numbered, remove them from the output." +
+                "If it is not Java code, respond with 'NOT AN IMAGE'"),
+                ImageContent.from(ImageTool.convertUrl(URI.create("https://i.postimg.cc/fL6x1MK9/screenshot.png")),
+                        "image/png"));
 
         ChatResponse response = chatLanguageModel.chat(userMessage);
         return response.aiMessage().text();

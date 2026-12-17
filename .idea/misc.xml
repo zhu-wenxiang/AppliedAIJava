@@ -8,6 +8,14 @@
         <option value="$PROJECT_DIR$/pom.xml" />
         <option value="$PROJECT_DIR$/clientquarkus/pom.xml" />
         <option value="$PROJECT_DIR$/opencv/pom.xml" />
+        <option value="$PROJECT_DIR$/langchain4java/pom.xml" />
+        <option value="$PROJECT_DIR$/langchain4jplainjava/pom.xml" />
+        <option value="$PROJECT_DIR$/langchain4jspringboot/pom.xml" />
+        <option value="$PROJECT_DIR$/langchain4jquarkus/pom.xml" />
+        <option value="$PROJECT_DIR$/chatbotwithtools/pom.xml" />
+        <option value="$PROJECT_DIR$/chatbotwithtools2/pom.xml" />
+        <option value="$PROJECT_DIR$/embeddingcal/pom.xml" />
+        <option value="$PROJECT_DIR$/embeddingquarkus/pom.xml" />
       </list>
     </option>
   </component>
