@@ -17,6 +17,8 @@
         <option value="$PROJECT_DIR$/embeddingcal/pom.xml" />
         <option value="$PROJECT_DIR$/embeddingquarkus/pom.xml" />
         <option value="$PROJECT_DIR$/clusterquarkus/pom.xml" />
+        <option value="$PROJECT_DIR$/moviesearch/pom.xml" />
+        <option value="$PROJECT_DIR$/moviesearch2/pom.xml" />
       </list>
     </option>
   </component>

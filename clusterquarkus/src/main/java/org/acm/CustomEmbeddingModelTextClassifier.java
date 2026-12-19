@@ -221,5 +221,6 @@ public class CustomEmbeddingModelTextClassifier {
                 classifier
                         .classify("I don't want to hear anyone, I want to live alone")
         );
+        System.out.println(classifier.classifyWithScores("I don't want to hear anyone, I want to live alone").scoredLabels().toString());
     }
 }
